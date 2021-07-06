@@ -10,7 +10,6 @@
 - [0707](https://github.com/woowa-techcamp-2021-dd/baemin-5/wiki/0707-%EC%8A%A4%ED%81%AC%EB%9F%BC)
 - [0708](https://github.com/woowa-techcamp-2021-dd/baemin-5/wiki/0708-%EC%8A%A4%ED%81%AC%EB%9F%BC)
 - [0709](https://github.com/woowa-techcamp-2021-dd/baemin-5/wiki/0709-%EC%8A%A4%ED%81%AC%EB%9F%BC)
-- [0710](https://github.com/woowa-techcamp-2021-dd/baemin-5/wiki/0710-%EC%8A%A4%ED%81%AC%EB%9F%BC)
 
 ## 활동 기록
 
