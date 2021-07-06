@@ -1,15 +1,15 @@
 ## 스크럼
 
-- [0706]()
+- [0706](https://github.com/woowa-techcamp-2021-dd/baemin-5/wiki/0706-%EC%8A%A4%ED%81%AC%EB%9F%BC)
 
-## 그라운드 룰
+## 팀 문서
 
-- []()
+- [팀 목표](https://github.com/woowa-techcamp-2021-dd/baemin-5/wiki/%ED%8C%80-%EB%AA%A9%ED%91%9C)
+- [Ground Rule](https://github.com/woowa-techcamp-2021-dd/baemin-5/wiki/Ground-Rule)
+- [Feature List](https://github.com/woowa-techcamp-2021-dd/baemin-5/wiki/Feature-List)
 
 ## 활동 기록
 
 - [0705]()
 - [0706]()
 
-
-## Feature List
