@@ -13,3 +13,7 @@
 - [0705](https://github.com/woowa-techcamp-2021-dd/baemin-5/wiki/%ED%99%9C%EB%8F%99%EA%B8%B0%EB%A1%9D---0705)
 - [0706](https://github.com/woowa-techcamp-2021-dd/baemin-5/wiki/%ED%99%9C%EB%8F%99%EA%B8%B0%EB%A1%9D---0706)
 
+## 학습한 내용들 정리
+
+- [Pug](https://github.com/woowa-techcamp-2021-dd/baemin-5/wiki/Pug)
+- [NeDB](https://github.com/woowa-techcamp-2021-dd/baemin-5/wiki/NeDB)
