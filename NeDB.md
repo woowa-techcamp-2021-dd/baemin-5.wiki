@@ -2,6 +2,7 @@ NeDB
 
 ## nedb 사용법
 
+```
 // nedb 로드
 const Datastore = require('nedb');
 // 자동 로드 및 데이터베이스 파일 생성
@@ -20,8 +21,8 @@ let user2 = {
 
 // 비동기적으로 동작
 // 삽입
-db.insert([user1, user2], function(err, newDoc){
-    console.log('레코드 삽입 결과: ' + newDoc);
+db.insert([user1, user2], function(err, savedData){
+    console.log('레코드 삽입 결과: ' + savedData);
 });
 
 // 레코드 전체 개수
@@ -30,8 +31,8 @@ db.count({}, function(err, count){
 });
 
 // 레코드 조건 검색
-db.find({id: 'user1'}, function(err, docs){
-    console.log('레코드 검색 결과: ' + docs);
+db.find({id: 'user1'}, function(err, savedData){
+    console.log('레코드 검색 결과: ' + savedData);
 })
 
 // 레코드 수정 테스트
@@ -43,7 +44,7 @@ db.update({id:'user1'}, {$set:{pwd: '1234'}}, function(err, numDocs){
 db.remove({id:'user1'}, function(err, numDocs){
     console.log('레코드 삭제 반영 수: ' + numDocs)
 });
-
+```
 
 ## 참조 링크
 
