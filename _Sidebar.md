@@ -24,5 +24,6 @@
 - [tips](https://github.com/woowa-techcamp-2021-dd/baemin-5/wiki/tips)
 - [Pug](https://github.com/woowa-techcamp-2021-dd/baemin-5/wiki/Pug)
 - [NeDB](https://github.com/woowa-techcamp-2021-dd/baemin-5/wiki/NeDB)
-- [parcel]()
 - [git fetch-merge](https://github.com/woowa-techcamp-2021-dd/baemin-5/wiki/git-fetch---merge)
+- [express-session]()
+- [bcrypt]()
