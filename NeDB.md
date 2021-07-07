@@ -1,4 +1,4 @@
-NeDB
+
 
 ## nedb 사용법
 
@@ -49,3 +49,6 @@ db.remove({id:'user1'}, function(err, numDocs){
 ## 참조 링크
 
 - [Embedded DB(nedb) 및 암호화](https://velog.io/@jangky000/Embedded-DB-%EC%97%B0%EA%B2%B0-%EB%B0%8F-%EC%95%94%ED%98%B8%ED%99%94)
+- [[javascript] 자바스크립트 기반의 NeDB 사용하기](https://sub0709.tistory.com/51)
+
+
