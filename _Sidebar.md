@@ -18,7 +18,6 @@
 - [0707](https://github.com/woowa-techcamp-2021-dd/baemin-5/wiki/%ED%99%9C%EB%8F%99%EA%B8%B0%EB%A1%9D---0707)
 - [0708](https://github.com/woowa-techcamp-2021-dd/baemin-5/wiki/%ED%99%9C%EB%8F%99%EA%B8%B0%EB%A1%9D---0708)
 - [0709](https://github.com/woowa-techcamp-2021-dd/baemin-5/wiki/%ED%99%9C%EB%8F%99%EA%B8%B0%EB%A1%9D---0709)
-
 - [주간회고]()
 
 
