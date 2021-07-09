@@ -27,4 +27,4 @@
 - [git fetch-merge](https://github.com/woowa-techcamp-2021-dd/baemin-5/wiki/git-fetch---merge)
 - [express-session]()
 - [bcrypt]()
-- [BE 수업 0708 ]()
+- [BE 수업 0708 ](https://github.com/woowa-techcamp-2021-dd/baemin-5/wiki/%EB%B0%B1%EC%97%94%EB%93%9C-%EC%88%98%EC%97%85-%ED%82%A4%EC%9B%8C%EB%93%9C-%EB%A9%94%EB%AA%A8)
