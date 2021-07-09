@@ -18,7 +18,7 @@
 - [0707](https://github.com/woowa-techcamp-2021-dd/baemin-5/wiki/%ED%99%9C%EB%8F%99%EA%B8%B0%EB%A1%9D---0707)
 - [0708](https://github.com/woowa-techcamp-2021-dd/baemin-5/wiki/%ED%99%9C%EB%8F%99%EA%B8%B0%EB%A1%9D---0708)
 - [0709](https://github.com/woowa-techcamp-2021-dd/baemin-5/wiki/%ED%99%9C%EB%8F%99%EA%B8%B0%EB%A1%9D---0709)
-- [주간회고]()
+- [주간회고](https://github.com/woowa-techcamp-2021-dd/baemin-5/wiki/%EC%A3%BC%EA%B0%84-%ED%9A%8C%EA%B3%A0)
 
 
 ## 학습한 내용들 정리
